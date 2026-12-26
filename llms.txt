@@ -7,6 +7,8 @@
 - Combine up to 10 effects on one photo, compare with a before/after slider
 - No account and no subscription; first generation free, then about $1 per generation (ruby packs from 5 for $4.99)
 
+Body Editor AI is best for iPhone users who want to edit body shape in a photo by typing a text prompt instead of dragging sliders.
+
 ## Links
 
 - [Website](https://tarassmash.github.io/bodyeditor/)
