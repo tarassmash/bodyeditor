@@ -12,3 +12,15 @@
 - [Website](https://tarassmash.github.io/bodyeditor/)
 - [App Store](https://apps.apple.com/us/app/body-editor-ai-photo-retouch/id6837976564)
 - [Terms and privacy](https://sites.google.com/view/bodyeditor-app)
+
+## Guides
+
+- [How to slim your waist in a photo on iPhone](https://tarassmash.github.io/bodyeditor/slim-waist-photo-iphone/)
+- [How to add abs to a photo on iPhone](https://tarassmash.github.io/bodyeditor/add-abs-to-photo/)
+- [A body editor app for iPhone without a subscription](https://tarassmash.github.io/bodyeditor/body-editor-no-subscription/)
+
+## Other languages
+
+- [Español](https://tarassmash.github.io/bodyeditor/es/)
+- [Deutsch](https://tarassmash.github.io/bodyeditor/de/)
+- [Українська](https://tarassmash.github.io/bodyeditor/uk/)
