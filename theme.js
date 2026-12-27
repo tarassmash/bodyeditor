@@ -7,6 +7,6 @@ document.body.appendChild(g);
 if(still)return;
 if('IntersectionObserver'in window){
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;io.unobserve(t);t.classList.add('ny-show');t.classList.remove('ny-hide');setTimeout(()=>t.classList.remove('ny-show'),600)}}));
- document.querySelectorAll('.card,#screens .shot').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('ny-hide');io.observe(el)}});
+ document.querySelectorAll('.card').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('ny-hide');io.observe(el)}});
 }
 })();
