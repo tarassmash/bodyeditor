@@ -1,0 +1,27 @@
+/* New Year theme */
+:root{--bg:#080b16;--card:#121a2d;--accent:#ff4f6d;--accent2:#7c5cff;--gold:#f5cf7a}
+body{background:radial-gradient(900px 520px at 70% -80px,rgba(245,207,122,.13),transparent 70%),radial-gradient(700px 700px at 0% 30%,rgba(124,92,255,.16),transparent 70%),radial-gradient(700px 700px at 100% 65%,rgba(255,79,109,.11),transparent 70%),var(--bg);overflow-x:hidden}
+.wrap.hero{padding-left:20px;padding-right:20px}
+header{padding-top:34px}
+.logo::before{content:"🎄 "}
+.btn{transition:transform .25s,box-shadow .25s,filter .25s;box-shadow:0 8px 24px -8px rgba(255,79,109,.7)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 14px 30px -8px rgba(245,207,122,.7)}
+h1 span{background:linear-gradient(100deg,#fff3c4,var(--gold),#ff7a95,#a996ff,#fff3c4);background-size:250% auto;-webkit-background-clip:text;background-clip:text;animation:ny-shine 7s linear infinite}
+h2::after{content:"";display:block;width:64px;height:3px;border-radius:3px;margin-top:8px;background:linear-gradient(90deg,var(--gold),var(--accent))}
+.card,.steps li,.faq details{border:1px solid rgba(255,255,255,.07)}
+.card{transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(245,207,122,.45);box-shadow:0 16px 34px rgba(0,0,0,.4)}
+#screens img{transition:transform .35s,box-shadow .35s}
+#screens a:hover img{transform:translateY(-6px);box-shadow:0 20px 44px rgba(245,207,122,.2)}
+.hero>div{animation:ny-rise .7s ease-out both}
+.hero>.shots{animation-delay:.12s}
+.ny-new{color:var(--gold);font-weight:700;letter-spacing:.04em;margin-bottom:12px}
+.ny-garland{position:absolute;top:0;left:0;right:0;height:24px;display:flex;justify-content:space-around;border-top:1px solid rgba(255,255,255,.18);pointer-events:none}
+.ny-garland i{width:8px;height:11px;margin-top:3px;border-radius:50%;background:var(--c);box-shadow:0 0 10px 3px var(--c);animation:ny-twinkle 1.8s ease-in-out infinite alternate}
+#ny-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.ny-hide{opacity:0;transform:translateY(18px)}
+.ny-show{transition:opacity .5s,transform .5s}
+@keyframes ny-shine{to{background-position:250% center}}
+@keyframes ny-rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes ny-twinkle{from{opacity:.35}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
