@@ -14,14 +14,15 @@ h2::after{content:"";display:block;width:64px;height:3px;border-radius:3px;margi
 #screens img{transition:transform .35s,box-shadow .35s}
 #screens a:hover img{transform:translateY(-6px);box-shadow:0 20px 44px rgba(245,207,122,.2)}
 .hero>div{animation:ny-rise .7s ease-out both}
-.hero>.shots{animation-delay:.12s}
 .ny-new{color:var(--gold);font-weight:700;letter-spacing:.04em;margin-bottom:12px}
 .ny-garland{position:absolute;top:0;left:0;right:0;height:24px;display:flex;justify-content:space-around;border-top:1px solid rgba(255,255,255,.18);pointer-events:none}
 .ny-garland i{width:8px;height:11px;margin-top:3px;border-radius:50%;background:var(--c);box-shadow:0 0 10px 3px var(--c);animation:ny-twinkle 3s ease-in-out infinite alternate}
-#ny-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 .ny-hide{opacity:0;transform:translateY(18px)}
 .ny-show{transition:opacity .5s,transform .5s}
 @keyframes ny-shine{to{background-position:250% center}}
 @keyframes ny-rise{from{opacity:0;transform:translateY(20px)}}
 @keyframes ny-twinkle{from{opacity:.35}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap.hero{display:block;text-align:center;padding-bottom:10px}
+.hero .lead{margin-left:auto;margin-right:auto}
+.hero>div>div{justify-content:center}
