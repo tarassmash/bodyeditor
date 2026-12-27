@@ -66,5 +66,7 @@ h2::after{margin:12px auto 0}
 #screens img{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
 #screens .shot{-webkit-touch-callout:none}
 
-.ah-badge{display:block;width:260px;margin:0 auto 16px;line-height:0}
-.ah-badge img{display:block;width:260px;height:56px;margin:0}
+.ah-badge{display:flex;width:260px;height:56px;margin:0 auto 16px;border:1px solid #2c2942;border-radius:10px;overflow:hidden;background:#101014;color:#fff;text-decoration:none;text-align:left}
+.ah-badge b{display:flex;align-items:center;justify-content:center;width:64px;background:linear-gradient(135deg,#ffd75e,#e8ac22);color:#3a2a06;font-size:22px;font-weight:800}
+.ah-badge span{display:flex;flex-direction:column;justify-content:center;padding-left:14px;font-size:18px;font-weight:800;line-height:1.2}
+.ah-badge small{font-size:11px;letter-spacing:.14em;color:#a59cc8}
