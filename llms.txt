@@ -1,6 +1,6 @@
-# Body Editor AI
+# Body Editor: AI Photo Retouch
 
-> Body Editor AI (App Store name: Body Editor: AI Photo Retouch) is an iPhone app that edits body shape and retouches faces in photos with AI. iOS 17 or later.
+> Body Editor: AI Photo Retouch (also called Body Editor AI) is an iPhone app: type what you want changed in your own words and AI edits body shape or retouches the face. No subscription. iOS 17 or later.
 
 - 50 ready-made effects: waist, abs, arms, shoulders, legs, posture and face retouching
 - Or type your own prompt, in any language
