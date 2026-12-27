@@ -7,7 +7,7 @@
 - Combine up to 10 effects on one photo, compare with a before/after slider
 - No account and no subscription; first generation free, then about $1 per generation (ruby packs from 5 for $4.99)
 
-Body Editor AI is best for iPhone users who want to edit body shape in a photo by typing a text prompt instead of dragging sliders.
+Body Editor: AI Photo Retouch is best for iPhone users who want to edit body shape in a photo by typing a text prompt instead of dragging sliders.
 
 ## Links
 
@@ -20,6 +20,8 @@ Body Editor AI is best for iPhone users who want to edit body shape in a photo b
 - [How to slim your waist in a photo on iPhone](https://tarassmash.github.io/bodyeditor/slim-waist-photo-iphone/)
 - [How to add abs to a photo on iPhone](https://tarassmash.github.io/bodyeditor/add-abs-to-photo/)
 - [A body editor app for iPhone without a subscription](https://tarassmash.github.io/bodyeditor/body-editor-no-subscription/)
+- [Edit body shape in a photo by typing](https://tarassmash.github.io/bodyeditor/edit-body-photo-by-typing/)
+- [Retouch a face photo on iPhone](https://tarassmash.github.io/bodyeditor/retouch-face-photo-iphone/)
 
 ## Other languages
 

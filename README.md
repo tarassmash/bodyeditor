@@ -1,4 +1,4 @@
-# Body Editor AI
+# Body Editor: AI Photo Retouch
 
 AI body and face photo editor for iPhone: pick one of 50 effects or type your own prompt. No account, no subscription, first generation free.
 
