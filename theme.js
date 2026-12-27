@@ -11,9 +11,9 @@ if('IntersectionObserver'in window){
 }
 const c=document.createElement('canvas');c.id='ny-snow';c.setAttribute('aria-hidden','true');document.body.appendChild(c);
 const x=c.getContext('2d');let w,h,f;
-const size=()=>{w=c.width=innerWidth;h=c.height=innerHeight;f=Array.from({length:Math.min(60,w/24|0)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+.6,v:Math.random()*.6+.3}))};
+const size=()=>{w=c.width=innerWidth;h=c.height=innerHeight;f=Array.from({length:Math.min(28,w/48|0)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+.6,v:Math.random()*.6+.3}))};
 let last=0;
-const tick=t=>{requestAnimationFrame(tick);if(t-last<32)return;last=t;x.clearRect(0,0,w,h);x.fillStyle='rgba(235,244,255,.55)';x.beginPath();
+const tick=t=>{requestAnimationFrame(tick);if(t-last<32)return;last=t;x.clearRect(0,0,w,h);x.fillStyle='rgba(235,244,255,.4)';x.beginPath();
  for(const p of f){p.y+=p.v*2;p.x+=Math.sin(p.y/60)*.5;if(p.y>h){p.y=-4;p.x=Math.random()*w}x.moveTo(p.x+p.r,p.y);x.arc(p.x,p.y,p.r,0,7)}x.fill()};
 size();addEventListener('resize',size,{passive:true});requestAnimationFrame(tick);
 })();
