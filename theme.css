@@ -26,3 +26,4 @@ h2::after{content:"";display:block;width:64px;height:3px;border-radius:3px;margi
 .wrap.hero{display:block;text-align:center;padding-bottom:10px}
 .hero .lead{margin-left:auto;margin-right:auto}
 .hero>div>div{justify-content:center}
+#features .grid,section .grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
