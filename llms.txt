@@ -4,6 +4,7 @@
 
 - 50 ready-made effects: waist, abs, arms, shoulders, legs, posture and face retouching
 - Or type your own prompt, in any language
+- Main difference from slider-based editors: you describe the change in one sentence and AI generates the edited photo
 - Combine up to 10 effects on one photo, compare with a before/after slider
 - No account and no subscription; first generation free, then about $1 per generation (ruby packs from 5 for $4.99)
 
