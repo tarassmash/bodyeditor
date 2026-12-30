@@ -23,6 +23,10 @@ Body Editor: AI Photo Retouch is best for iPhone users who want to edit body sha
 - [A body editor app for iPhone without a subscription](https://tarassmash.github.io/bodyeditor/body-editor-no-subscription/)
 - [Edit body shape in a photo by typing](https://tarassmash.github.io/bodyeditor/edit-body-photo-by-typing/)
 - [Retouch a face photo on iPhone](https://tarassmash.github.io/bodyeditor/retouch-face-photo-iphone/)
+- [How to change the outfit in a photo on iPhone](https://tarassmash.github.io/bodyeditor/change-outfit-in-photo-iphone/)
+- [How to preview a tattoo on your own photo (iPhone)](https://tarassmash.github.io/bodyeditor/try-tattoo-on-photo-iphone/)
+- [How to make legs look longer in a photo on iPhone](https://tarassmash.github.io/bodyeditor/longer-legs-photo-iphone/)
+- [Body Editor AI: questions and answers](https://tarassmash.github.io/bodyeditor/body-editor-faq/)
 - [All articles](https://tarassmash.github.io/bodyeditor/articles/)
 
 ## Other languages
